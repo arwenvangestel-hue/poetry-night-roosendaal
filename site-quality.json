@@ -8,5 +8,8 @@
       "url": "/",
       "file": "index.html"
     }
+  ],
+  "additionalPaths": [
+    "/cookievoorwaarden.html"
   ]
 }
