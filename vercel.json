@@ -21,7 +21,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'; upgrade-insecure-requests; script-src 'self' 'sha256-6+pYNBPT83ZNeEXieG8N2vEKyjfd9D6+6HpljLQyMiA='; connect-src https://www.openpoetrynight.nl/_vercel/insights/ https://openpoetrynight.nl/_vercel/insights/"
+          "value": "default-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'; upgrade-insecure-requests; script-src 'self' 'sha256-6+pYNBPT83ZNeEXieG8N2vEKyjfd9D6+6HpljLQyMiA='; connect-src https://vangesteldigitaal.nl/api/klantmeting https://www.openpoetrynight.nl/_vercel/insights/ https://openpoetrynight.nl/_vercel/insights/"
         }
       ]
     }
